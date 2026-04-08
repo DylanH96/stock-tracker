@@ -1,0 +1,8 @@
+# created by virtualenv automatically
+# dont use "*" unless you want to ignore everything
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+.idea/
